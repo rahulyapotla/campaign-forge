@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.vscode/
+
+# Source documents and generated content
+data/inputs/
+data/outputs/
