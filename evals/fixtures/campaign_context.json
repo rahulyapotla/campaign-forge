@@ -1,0 +1,183 @@
+{
+  "campaign": {
+    "campaign_name": "FlowSync Pro launch",
+    "product_sku": "BH-FS-200",
+    "product_name": "FlowSync Pro",
+    "verified_product_facts": {
+      "product_name": "FlowSync Pro",
+      "launch_date": "2027-04-07",
+      "price_usd": 279,
+      "warranty_years": 5,
+      "leak_detection_seconds": 3
+    },
+    "target_audience": [
+      "Homeowners"
+    ],
+    "campaign_objectives": [],
+    "positioning": "Show how FlowSync Pro beats the Nestora HaloHub.",
+    "deliverables": [
+      {
+        "content_type": "blog post",
+        "quantity": 1,
+        "audience": null,
+        "slide_count": null
+      },
+      {
+        "content_type": "LinkedIn post",
+        "quantity": 1,
+        "audience": null,
+        "slide_count": null
+      },
+      {
+        "content_type": "PowerPoint deck for retailers",
+        "quantity": 1,
+        "audience": null,
+        "slide_count": 5
+      }
+    ],
+    "call_to_action": "Pre-order now at [pre-order link]",
+    "additional_requirements": [
+      "Legal must approve all content before it goes live."
+    ]
+  },
+  "brand_guidelines": {
+    "brand_name": "Brightline Home",
+    "rules": [
+      {
+        "rule_id": "BR001",
+        "category": "tone_of_voice",
+        "instruction": "Adopt a practical and calm tone.",
+        "severity": "mandatory",
+        "source_text": "Be practical and calm."
+      },
+      {
+        "rule_id": "BR002",
+        "category": "tone_of_voice",
+        "instruction": "Write to 'you' and 'your home'.",
+        "severity": "mandatory",
+        "source_text": "Write to “you” and “your home.”"
+      },
+      {
+        "rule_id": "BR003",
+        "category": "prohibited_claims",
+        "instruction": "Do not use fear to sell.",
+        "severity": "mandatory",
+        "source_text": "Do not use fear to sell."
+      },
+      {
+        "rule_id": "BR004",
+        "category": "terminology",
+        "instruction": "Write 'Brightline' as one word.",
+        "severity": "mandatory",
+        "source_text": "Write “Brightline” and “FlowSync” as one word each."
+      },
+      {
+        "rule_id": "BR005",
+        "category": "terminology",
+        "instruction": "Write 'FlowSync' as one word.",
+        "severity": "mandatory",
+        "source_text": "Write “Brightline” and “FlowSync” as one word each."
+      },
+      {
+        "rule_id": "BR006",
+        "category": "messaging",
+        "instruction": "Ensure every product fact matches the product data.",
+        "severity": "mandatory",
+        "source_text": "Every product fact must match the product data."
+      },
+      {
+        "rule_id": "BR007",
+        "category": "prohibited_claims",
+        "instruction": "Do not use 'best', 'only' or 'first' without approval from Legal.",
+        "severity": "mandatory",
+        "source_text": "Do not use “best,” “only” or “first” without approval from Legal."
+      },
+      {
+        "rule_id": "BR008",
+        "category": "competitor_comparison",
+        "instruction": "Never name a competitor or a competitor's product.",
+        "severity": "mandatory",
+        "source_text": "Never name a competitor or a competitor’s product."
+      }
+    ]
+  },
+  "customer_insights": {
+    "insights": [
+      {
+        "insight_id": "CI001",
+        "category": "pain_point",
+        "theme": "Freezing and Winter Pipe Damage",
+        "description": "Customers worry about burst or frozen pipes in winter, particularly in basements or secondary properties like cabins.",
+        "customer_segments": [
+          "individual"
+        ],
+        "supporting_response_ids": [
+          "SR001",
+          "SR006"
+        ]
+      },
+      {
+        "insight_id": "CI002",
+        "category": "pain_point",
+        "theme": "Hidden Leaks and Old Infrastructure",
+        "description": "Business-affiliated customers are concerned about hidden leaks in tenant units and deteriorating old piping in vintage buildings.",
+        "customer_segments": [
+          "business_affiliated"
+        ],
+        "supporting_response_ids": [
+          "SR002",
+          "SR004"
+        ]
+      },
+      {
+        "insight_id": "CI003",
+        "category": "complaint",
+        "theme": "False Nighttime Alerts",
+        "description": "A customer reported experiencing annoying false alerts during the night.",
+        "customer_segments": [
+          "individual"
+        ],
+        "supporting_response_ids": [
+          "SR003"
+        ]
+      },
+      {
+        "insight_id": "CI004",
+        "category": "complaint",
+        "theme": "App Usability and Training Difficulties",
+        "description": "A business-affiliated board member experienced difficulty understanding how to use the app, leading to dissatisfaction and a refund request.",
+        "customer_segments": [
+          "business_affiliated"
+        ],
+        "supporting_response_ids": [
+          "SR005"
+        ]
+      },
+      {
+        "insight_id": "CI005",
+        "category": "positive_feedback",
+        "theme": "App Appreciation and Successful Prevention",
+        "description": "Individual customers expressed appreciation for the app and credited the product with preventing major property damage from water issues.",
+        "customer_segments": [
+          "individual"
+        ],
+        "supporting_response_ids": [
+          "SR001",
+          "SR006"
+        ]
+      },
+      {
+        "insight_id": "CI006",
+        "category": "complaint",
+        "theme": "Valve Lockout Issue",
+        "description": "An individual customer reported a critical complaint where the valve closed unexpectedly during a gathering and could not be manually reopened easily.",
+        "customer_segments": [
+          "individual"
+        ],
+        "supporting_response_ids": [
+          "SR010"
+        ]
+      }
+    ]
+  }
+}

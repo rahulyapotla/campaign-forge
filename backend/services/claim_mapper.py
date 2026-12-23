@@ -29,8 +29,13 @@ class ClaimMapper:
                 if claim.catalog_field not in catalog_fields:
                     raise ValueError(f"Invalid catalog field: {claim.catalog_field}")
 
-                if claim.extracted_value is None:
-                    raise ValueError(f"Missing extracted value: {claim.original_claim}")
+                for claim in result.claims:
+                    if claim.mapping_status == "mapped":
+                        if claim.catalog_field not in catalog_fields:
+                            raise ValueError(f"Invalid catalog field: {claim.catalog_field}")
+
+                    elif claim.catalog_field is not None:
+                        raise ValueError("Unsupported claim cannot have a catalog field")
 
             elif claim.catalog_field is not None:
                 raise ValueError("Unsupported claim cannot have a catalog field")

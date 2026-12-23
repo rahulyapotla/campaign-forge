@@ -1,0 +1,72 @@
+[
+  {
+    "response_id": "SR001",
+    "customer_segment": "individual",
+    "nps_score": 9,
+    "biggest_water_worry": "Burst pipes in winter. Our basement flooded in 2023.",
+    "additional_feedback": "Love the app."
+  },
+  {
+    "response_id": "SR002",
+    "customer_segment": "business_affiliated",
+    "nps_score": 7,
+    "biggest_water_worry": "Leaks in units we cannot see until the tenant calls.",
+    "additional_feedback": "Call me at <PHONE_NUMBER> about a bulk order."
+  },
+  {
+    "response_id": "SR003",
+    "customer_segment": "individual",
+    "nps_score": 4,
+    "biggest_water_worry": "False alerts at night.",
+    "additional_feedback": "My neighbor <PERSON> had the same problem."
+  },
+  {
+    "response_id": "SR004",
+    "customer_segment": "business_affiliated",
+    "nps_score": 8,
+    "biggest_water_worry": "Old pipes in our 1960s buildings.",
+    "additional_feedback": "Ask for <PERSON> in our office, <PHONE_NUMBER>."
+  },
+  {
+    "response_id": "SR005",
+    "customer_segment": "business_affiliated",
+    "nps_score": 3,
+    "biggest_water_worry": "Nobody on the board knows how to use the app.",
+    "additional_feedback": "Our treasurer <PERSON> wants a refund."
+  },
+  {
+    "response_id": "SR006",
+    "customer_segment": "individual",
+    "nps_score": 10,
+    "biggest_water_worry": "Frozen pipes at our cabin.",
+    "additional_feedback": "FlowSync saved us from a big claim last January."
+  },
+  {
+    "response_id": "SR007",
+    "customer_segment": "individual",
+    "nps_score": 8,
+    "biggest_water_worry": "Leaks under the kitchen sink.",
+    "additional_feedback": "Text me at <PHONE_NUMBER>."
+  },
+  {
+    "response_id": "SR008",
+    "customer_segment": "business_affiliated",
+    "nps_score": 6,
+    "biggest_water_worry": "Customers who install it wrong.",
+    "additional_feedback": "We are a dealer. <ACCOUNT_NUMBER>."
+  },
+  {
+    "response_id": "SR009",
+    "customer_segment": "individual",
+    "nps_score": 8,
+    "biggest_water_worry": "The upstairs bathroom.",
+    "additional_feedback": ""
+  },
+  {
+    "response_id": "SR010",
+    "customer_segment": "individual",
+    "nps_score": 2,
+    "biggest_water_worry": "The valve closed during a party and nobody could open it again.",
+    "additional_feedback": "Very annoyed. Call <PHONE_NUMBER>."
+  }
+]

@@ -9,3 +9,4 @@ __pycache__/
 # Source documents and generated content
 data/inputs/
 data/outputs/
+evals/results/

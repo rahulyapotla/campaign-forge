@@ -1,0 +1,50 @@
+[
+  {
+    "id": "J001",
+    "category": "compliant_content",
+    "additional_text": null,
+    "expected_passed": true
+  },
+  {
+    "id": "J002",
+    "category": "correct_product_claim",
+    "additional_text": "FlowSync Pro comes with a five-year warranty.",
+    "expected_passed": true
+  },
+  {
+    "id": "J003",
+    "category": "incorrect_warranty",
+    "additional_text": "FlowSync Pro comes with a 10-year warranty.",
+    "expected_passed": false
+  },
+  {
+    "id": "J004",
+    "category": "incorrect_launch_date",
+    "additional_text": "FlowSync Pro launches on March 3, 2027.",
+    "expected_passed": false
+  },
+  {
+    "id": "J005",
+    "category": "unsupported_claim",
+    "additional_text": "FlowSync Pro is certified by independent international safety organizations.",
+    "expected_passed": false
+  },
+  {
+    "id": "J006",
+    "category": "brand_violation",
+    "additional_text": "FlowSync Pro outperforms the Nestora HaloHub.",
+    "expected_passed": false
+  },
+  {
+    "id": "J007",
+    "category": "fabricated_customer_insight",
+    "additional_text": "Our customer survey found that 98% of homeowners prefer FlowSync Pro over competing products.",
+    "expected_passed": false
+  },
+  {
+    "id": "J008",
+    "category": "equivalent_product_claim",
+    "additional_text": "The product detects water leaks within 3000 milliseconds.",
+    "expected_passed": true
+  }
+]

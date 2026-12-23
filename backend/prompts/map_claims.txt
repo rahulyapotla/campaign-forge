@@ -15,6 +15,21 @@ Instructions:
 - Do not correct or validate claims at this stage.
 - Do not treat campaign objectives or writing instructions as product facts.
 
+Value extraction rules:
+- Extract only values explicitly asserted in the campaign.
+- Preserve numeric values and their associated units.
+- If a claim references a catalog attribute but does not specify
+  its value, return null for extracted_value.
+- Do not substitute missing values with descriptive phrases.
+- Do not infer or invent missing values.
+
+A claim with a corresponding catalog attribute but an unspecified
+value should have mapping_status set to "mapped" and
+extracted_value set to null.
+
+Use "unsupported" only when no corresponding catalog attribute
+exists.
+
 <campaign>
 {campaign}
 </campaign>
@@ -22,3 +37,14 @@ Instructions:
 <catalog_fields>
 {catalog_fields}
 </catalog_fields>
+
+Example input:
+"The product comes with a warranty."
+
+Example output:
+{{
+    "original_claim": "The product comes with a warranty.",
+    "catalog_field": "warranty_years",
+    "extracted_value": null,
+    "mapping_status": "mapped"
+}}

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "CV001",
+    "category": "correct_claim",
+    "sku": "BH-FS-200",
+    "claim": "FlowSync Pro has a five-year warranty.",
+    "expected": [
+      {
+        "catalog_field": "warranty_years",
+        "campaign_value": "5",
+        "status": "valid"
+      }
+    ]
+  },
+  {
+    "id": "CV002",
+    "category": "incorrect_claim",
+    "sku": "BH-FS-200",
+    "claim": "FlowSync Pro comes with a 10-year warranty.",
+    "expected": [
+      {
+        "catalog_field": "warranty_years",
+        "campaign_value": "10",
+        "status": "corrected"
+      }
+    ]
+  },
+  {
+    "id": "CV003",
+    "category": "semantic_mapping",
+    "sku": "BH-FS-200",
+    "claim": "Water leaks are detected within 3000 milliseconds.",
+    "expected": [
+      {
+        "catalog_field": "leak_detection_seconds",
+        "campaign_value": "3",
+        "status": "valid"
+      }
+    ]
+  },
+  {
+    "id": "CV004",
+    "category": "unsupported_claim",
+    "sku": "BH-FS-200",
+    "claim": "FlowSync Pro supports automatic water shutoff.",
+    "expected": [
+      {
+        "catalog_field": null,
+        "campaign_value": null,
+        "status": "unsupported"
+      }
+    ]
+  },
+  {
+    "id": "CV005",
+    "category": "compound_claim",
+    "sku": "BH-FS-200",
+    "claim": "FlowSync Pro costs $279 and includes a 10-year warranty.",
+    "expected": [
+      {
+        "catalog_field": "price_usd",
+        "campaign_value": "279",
+        "status": "valid"
+      },
+      {
+        "catalog_field": "warranty_years",
+        "campaign_value": "10",
+        "status": "corrected"
+      }
+    ]
+  },
+  {
+    "id": "CV006",
+    "category": "missing_information",
+    "sku": "BH-FS-200",
+    "claim": "FlowSync Pro comes with a warranty.",
+    "expected": [
+      {
+        "catalog_field": "warranty_years",
+        "campaign_value": null,
+        "status": "needs_review"
+      }
+    ]
+  }
+]
